@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=5">
-  <img alt="BuddhistAI: open Buddhist AI benchmarks and skills, built together" src="./assets/banner-light.svg?v=5" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=6">
+  <img alt="BuddhistAI: open Buddhist AI benchmarks and skills, built together" src="./assets/banner-light.svg?v=6" width="100%">
 </picture>
 
 <p align="center"><b>Find the best AI for your Buddhist project. Share what you build and have it tested.</b></p>
